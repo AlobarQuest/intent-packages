@@ -1,5 +1,5 @@
 package_id: rotation-change-manager-full-bearer
-current_state: ready_for_review
+current_state: approved
 revisions:
 - revision: 1
   hash: b85e34f33a5383deb19b8753bcca4e0fed1f00e19c9f56d95a4b7587105550bc
@@ -60,4 +60,10 @@ approvals:
   approved_at: '2026-10-26T13:23:40.297899+00:00'
   commit: 85b857b8a9355827bed89da4ff8b68f01421fce7
   event_id: evt-dbd1aebb003e42249ea400bccdbf9204
+- revision: 3
+  approved_hash: 19217026180472c5f6d4b9407ee01f014c18d2970dc97e434a884ecd93d03361
+  approver: policy:non-software-operational@v5
+  approved_at: '2026-11-29T01:08:25.004665+00:00'
+  commit: 0289da0d8132e117e36a6e5ce553144841038929
+  event_id: evt-b7e88b1defae45878c235cfbd0fc9ae2
 grants: []
