@@ -1,5 +1,5 @@
 package_id: rotation-change-manager-observe-bearer
-current_state: ready_for_review
+current_state: approved
 revisions:
 - revision: 1
   hash: 50b8b0f7629b801587d6f6807f000107245a1ef35d70c446b15a8b98152c2201
@@ -37,4 +37,10 @@ approvals:
   approved_at: '2026-10-19T12:24:51.913869+00:00'
   commit: 92282b6cebc0ce28ba3e74608047aabb9e2ded61
   event_id: evt-0a81b506d5694a2f860f1c4101e525a0
+- revision: 2
+  approved_hash: 1f933a4b45e08a1a2fd03fa0c4065e005b63737046a11e249f1467dcd9e66695
+  approver: policy:non-software-operational@v5
+  approved_at: '2026-11-29T01:09:04.006016+00:00'
+  commit: 0289da0d8132e117e36a6e5ce553144841038929
+  event_id: evt-aefb71e5adae4f83be6b21e0d60de62e
 grants: []
