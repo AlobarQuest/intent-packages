@@ -1,5 +1,5 @@
 package_id: rotation-change-manager-propose-bearer
-current_state: ready_for_review
+current_state: approved
 revisions:
 - revision: 1
   hash: 2d8eaec39c62919ebfd47e2e8d9b2b35701951d6e9ce612377de581479146cbf
@@ -37,4 +37,10 @@ approvals:
   approved_at: '2026-10-20T17:24:29.735796+00:00'
   commit: d808484e93f69a3e2e9f8e33a0e9160e077ceac7
   event_id: evt-9d158107604642749b37394021c1511b
+- revision: 2
+  approved_hash: 8334cf05e1e2c502df4ccf16f34f2d62f84b5839ab81c734f9fe6fea98942273
+  approver: policy:non-software-operational@v5
+  approved_at: '2026-11-29T01:08:51.620334+00:00'
+  commit: 0289da0d8132e117e36a6e5ce553144841038929
+  event_id: evt-74e91fc6f40b47e5b5e68ec2309afed5
 grants: []
