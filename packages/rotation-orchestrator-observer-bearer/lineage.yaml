@@ -1,5 +1,5 @@
 package_id: rotation-orchestrator-observer-bearer
-current_state: ready_for_review
+current_state: approved
 revisions:
 - revision: 1
   hash: de91342b515a94bfdcff2e9e793007d4450caf6049209ad90695c8e9c5be3669
@@ -60,4 +60,10 @@ approvals:
   approved_at: '2026-10-28T13:22:00.046659+00:00'
   commit: e8064d3b41c8fe9b0b37270ea48a0a4ec497105b
   event_id: evt-53087ea2883e4e0c96b22f9fb5f2d1b9
+- revision: 3
+  approved_hash: daa542b24c72b6541919198fdae29e316c4acbfb0c4747757ccc02ea4d842b91
+  approver: policy:non-software-operational@v5
+  approved_at: '2026-11-29T01:07:52.290153+00:00'
+  commit: 0289da0d8132e117e36a6e5ce553144841038929
+  event_id: evt-28b5edb10ca743c3b9555c94bdaa08a5
 grants: []
