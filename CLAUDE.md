@@ -31,7 +31,6 @@ PYTHONPATH=src python3 -m intent_packages <cmd>   # validate | hash | transition
   exits 1 with no message. The database tests run with
   `SECURITY_STANDARDS_DIR=<checkout with connection_params> scripts/check-integration.sh`, not
   `make check`; a checkout older than amendment 26 fails 7 of them.
-- Never merge — PRs wait for Devon.
 - The `factory` CLI speaks **HTTP** to the orchestrator API for every API call
   (`intent_packages/factory/api.py::OrchestratorApi`), and shells out to the `orchestrator` CLI
   **only** for local computation the orchestrator owns: `emit-intake-payload` and
